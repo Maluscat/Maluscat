@@ -1,20 +1,19 @@
 # Heya 🏳️‍🌈
-I'm Malus, a cheepup on the internet who studies computer science badly and
+I'm Malus, a cheetah on the internet who studies computer science badly and
 codes too much. You can check out some of my silly projects on my website
 [malus.zone 🐆](https://malus.zone). I'm active on
 [GitLab 🦊](https://gitlab.com/Maluscat) and [GitHub 🐙](https://github.com/Maluscat).
 
 ## Projects
-Coding is my main pastime - I love building cool stuff and improving my skills.
+Coding is my main pastime – I love building cool stuff and improving my skills.
 The majority of my projects have evolved from one another, resulting in my own
 little code ecosystem that I sink a lot of time into. I maintain some neat
 libraries and have built various web projects, all with a focus on being
-configurable, modular and easy to use.
+configurable, modular and easy to use. I don't use generative AI to write code.
 
 **Legend:**<br>
 ✅ Released and maintained or feature-complete<br>
-▶️ Unreleased but being developed<br>
-💤 Rarely worked on<br>
+▶️ Being developed<br>
 ❌ Not worked on anymore<br>
 
 
@@ -28,7 +27,7 @@ configurable, modular and easy to use.
 - ✅ [Website-Common](https://gitlab.com/Maluscat/website-common/),
     a bunch of shared templates and static files for internal use by all my websites
 - ▶️ [404-WebGL](https://gitlab.com/Maluscat/404-webgl), an upcoming 404 page
-- 💤 [Scratchet](https://gitlab.com/Maluscat/scratchet) ([GitHub](https://github.com/Maluscat/Scratchet)) ([Website](https://scratchet.malus.zone)),
+- ❌ [Scratchet](https://gitlab.com/Maluscat/scratchet) ([GitHub](https://github.com/Maluscat/Scratchet)) ([Website](https://scratchet.malus.zone)),
     a WebSocket based multiplayer drawing app with no external dependencies
 - ❌ [Snake](https://github.com/Maluscat/snake),
     a very rough implementation of both a normal game of Snake and Snake on three axes
@@ -68,7 +67,8 @@ configurable, modular and easy to use.
 - ✅ [vim-less-autocompile](https://github.com/Maluscat/vim-less-autocompile),
     a Vim plugin to automatically compile Less files to CSS on save
 - ✅ [codemirror-theme-moonfly](https://gitlab.com/Maluscat/codemirror-theme-moonfly) ([npm](https://www.npmjs.com/package/codemirror-theme-moonfly)),
-    a port of an excellent Vim dark theme for the [CodeMirror](https://codemirror.net/) editor
+    a port of an [excellent Vim dark theme](https://github.com/bluz71/vim-moonfly-colors)
+    for the [CodeMirror](https://codemirror.net/) web editor
 
 ### Standalone stuff
 - ✅ [dotfiles](https://github.com/Maluscat/dotfiles), containing my Vim config
